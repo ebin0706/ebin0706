@@ -94,7 +94,7 @@
 
 ## 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/ebin-antony-p-673106295  
-- Email: your-ebinantony0706@gmail.com  
+- Email: ebinantony0706@gmail.com  
 
 ---
 
